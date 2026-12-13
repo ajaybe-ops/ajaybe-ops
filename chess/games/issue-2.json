@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "issue": 2,
+  "playerColor": "w",
+  "engineColor": "b",
+  "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "moves": [],
+  "status": "active",
+  "createdAt": "2026-12-13T23:14:00.395Z",
+  "updatedAt": "2026-12-13T23:14:00.395Z"
+}
