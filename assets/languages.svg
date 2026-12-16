@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" role="img" aria-labelledby="t d">
   <title id="t">Language mix</title>
-  <desc id="d">Primary languages across 57 public repositories.</desc>
+  <desc id="d">Primary languages across 58 public repositories.</desc>
   <defs>
     <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
       <rect width="4" height="1" fill="#26ff9c" opacity="0.05" />
@@ -37,31 +37,31 @@
   <text x="852" y="30" class="mono sub" text-anchor="end">UPDATED 2026-12-16</text>
   <line x1="28" y1="40" x2="852" y2="40" stroke="#0c271d" />
   <rect x="28" y="78" width="824" height="16" rx="3" fill="#0a1d16" />
-  <rect x="28.00" y="78" width="419.58" height="16" rx="3" fill="#26ff9c" /><rect x="449.58" y="78" width="132.14" height="16" rx="3" fill="#16c87a" /><rect x="583.72" y="78" width="93.81" height="16" rx="3" fill="#0fa968" /><rect x="679.53" y="78" width="74.65" height="16" rx="3" fill="#7fdc9a" /><rect x="756.19" y="78" width="74.65" height="16" rx="3" fill="#2dd4bf" /><rect x="832.84" y="78" width="17.16" height="16" rx="3" fill="#113a2a" />
+  <rect x="28.00" y="78" width="410.00" height="16" rx="3" fill="#26ff9c" /><rect x="440.00" y="78" width="147.82" height="16" rx="3" fill="#16c87a" /><rect x="589.82" y="78" width="91.64" height="16" rx="3" fill="#0fa968" /><rect x="683.45" y="78" width="72.91" height="16" rx="3" fill="#7fdc9a" /><rect x="758.36" y="78" width="72.91" height="16" rx="3" fill="#2dd4bf" /><rect x="833.27" y="78" width="16.73" height="16" rx="3" fill="#113a2a" />
   <g>
       <rect x="28" y="125" width="9" height="9" rx="2" fill="#26ff9c" />
       <text x="46" y="134" class="mono" font-size="12" fill="#c8ffe3">Python</text>
-      <text x="414" y="134" class="mono" font-size="11" fill="#6fbf97" text-anchor="end">22 · 51.2%</text>
+      <text x="414" y="134" class="mono" font-size="11" fill="#6fbf97" text-anchor="end">22 · 50%</text>
     </g>
   <g>
       <rect x="452" y="125" width="9" height="9" rx="2" fill="#16c87a" />
       <text x="470" y="134" class="mono" font-size="12" fill="#c8ffe3">TypeScript</text>
-      <text x="838" y="134" class="mono" font-size="11" fill="#6fbf97" text-anchor="end">7 · 16.3%</text>
+      <text x="838" y="134" class="mono" font-size="11" fill="#6fbf97" text-anchor="end">8 · 18.2%</text>
     </g>
   <g>
       <rect x="28" y="153" width="9" height="9" rx="2" fill="#0fa968" />
       <text x="46" y="162" class="mono" font-size="12" fill="#c8ffe3">Jupyter Notebook</text>
-      <text x="414" y="162" class="mono" font-size="11" fill="#6fbf97" text-anchor="end">5 · 11.6%</text>
+      <text x="414" y="162" class="mono" font-size="11" fill="#6fbf97" text-anchor="end">5 · 11.4%</text>
     </g>
   <g>
       <rect x="452" y="153" width="9" height="9" rx="2" fill="#7fdc9a" />
       <text x="470" y="162" class="mono" font-size="12" fill="#c8ffe3">HTML</text>
-      <text x="838" y="162" class="mono" font-size="11" fill="#6fbf97" text-anchor="end">4 · 9.3%</text>
+      <text x="838" y="162" class="mono" font-size="11" fill="#6fbf97" text-anchor="end">4 · 9.1%</text>
     </g>
   <g>
       <rect x="28" y="181" width="9" height="9" rx="2" fill="#2dd4bf" />
       <text x="46" y="190" class="mono" font-size="12" fill="#c8ffe3">JavaScript</text>
-      <text x="414" y="190" class="mono" font-size="11" fill="#6fbf97" text-anchor="end">4 · 9.3%</text>
+      <text x="414" y="190" class="mono" font-size="11" fill="#6fbf97" text-anchor="end">4 · 9.1%</text>
     </g>
   <g>
       <rect x="452" y="181" width="9" height="9" rx="2" fill="#113a2a" />
@@ -69,5 +69,5 @@
       <text x="838" y="190" class="mono" font-size="11" fill="#6fbf97" text-anchor="end">1 · 2.3%</text>
     </g>
   <text x="28" y="222" class="mono" font-size="9" letter-spacing="1.4" fill="#6fbf97">PRIMARY LANGUAGE OF PUBLIC REPOSITORIES · FORKS EXCLUDED</text>
-  <text x="852" y="222" class="mono" font-size="9" letter-spacing="1.4" fill="#0d6b45" text-anchor="end">57 REPOS</text>
+  <text x="852" y="222" class="mono" font-size="9" letter-spacing="1.4" fill="#0d6b45" text-anchor="end">58 REPOS</text>
 </svg>
