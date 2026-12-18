@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" role="img" aria-labelledby="t d">
   <title id="t">Language mix</title>
-  <desc id="d">Primary languages across 58 public repositories.</desc>
+  <desc id="d">Primary languages across 59 public repositories.</desc>
   <defs>
     <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
       <rect width="4" height="1" fill="#26ff9c" opacity="0.05" />
@@ -69,5 +69,5 @@
       <text x="838" y="190" class="mono" font-size="11" fill="#6fbf97" text-anchor="end">1 · 2.3%</text>
     </g>
   <text x="28" y="222" class="mono" font-size="9" letter-spacing="1.4" fill="#6fbf97">PRIMARY LANGUAGE OF PUBLIC REPOSITORIES · FORKS EXCLUDED</text>
-  <text x="852" y="222" class="mono" font-size="9" letter-spacing="1.4" fill="#0d6b45" text-anchor="end">58 REPOS</text>
+  <text x="852" y="222" class="mono" font-size="9" letter-spacing="1.4" fill="#0d6b45" text-anchor="end">59 REPOS</text>
 </svg>
